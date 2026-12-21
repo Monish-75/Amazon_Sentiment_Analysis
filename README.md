@@ -25,7 +25,7 @@ Machine Learning Workflow
 
 Model Performance
 
-- Accuracy: 98.33%
+- Accuracy: 96.88%
 - Model: Logistic Regression
 
 Application
